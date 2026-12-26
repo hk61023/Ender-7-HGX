@@ -1,5 +1,7 @@
 # Ender-7 HGX Lite Toolhead · R12
 
+Original designs and documentation by hk61023 · [CC BY-SA 4.0](LICENSE) · [Attribution and third-party exclusions](NOTICE.md)
+
 [简体中文](README.zh-CN.md) · [Print files](https://github.com/hk61023/Ender-7-HGX/releases/download/R12/Ender7-HGX-R12-Print.zip) · [Full CAD package](https://github.com/hk61023/Ender-7-HGX/releases/download/R12/Ender7-HGX-R12-Full.zip) · [Earlier designs](https://github.com/hk61023/Ender-7-HGX/releases/tag/design-history)
 
 This Creality Ender-7 upgrade pairs a four-point HGX Lite carrier with a removable sleeve that holds both cooling ducts and both side fan mounts. **Already using A10? Print only B12_BED.stl.** R12 rounds the joints between the reinforced front bridge and the ducts.
