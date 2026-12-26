@@ -1,0 +1,67 @@
+﻿Group,Source path,Name,dx mm,dy mm,dz mm,Volume mm3
+01 Source pair,p,OEM plate,-40.0479,355.9238,0.0,18779.17149
+01 Four mounts,R6_AL,L A assumed M3x30,0,0,0,272.39539
+01 Four mounts,R6_BL,L B assumed M3x10,0,0,0,132.90239
+01 Four mounts,R6_AR,R A assumed M3x30,0,0,0,272.39539
+01 Four mounts,R6_BR,R B assumed M3x10,0,0,0,132.90239
+02 R10 two piece,A10,A HGX four point carrier,0,0,0,21508.34925
+02 R10 two piece,B10,B12 flared bridge + ducts,0,0,0,23649.35489
+09 R10 side hardware,SideM3_L,M3x8 flat 90 deg trial L,0,0,0,65.91834
+09 R10 side hardware,SideInsert_L,M3 4.2 x 4.8 nominal L,0,0,0,31.20129
+09 R10 side hardware,SideM3_R,M3x8 flat 90 deg trial R,0,0,0,65.91834
+09 R10 side hardware,SideInsert_R,M3 4.2 x 4.8 nominal R,0,0,0,31.20129
+08 HGX nuts,Nut6L,L square M3 5.5x2.4 nominal,0,0,0,55.17999
+08 HGX nuts,Nut6R,R square M3 5.5x2.4 nominal,0,0,0,55.17999
+03 Hotend 24V 60W reference,sinkR,Finned sink 25x15x32.5,0.0,-17.0,-8.05,7540.43074
+03 Hotend 24V 60W reference,grub2,M3x3 envelope,0.0,-17.0,-8.05,20.92395
+03 Hotend 24V 60W reference,break2,OD4 integrated neck,0.0,-17.0,-8.05,203.5752
+03 Hotend 24V 60W reference,coreR,Heater core - estimated,0.0,-17.0,-8.05,1116.66656
+03 Hotend 24V 60W reference,cerR,Ceramic sleeve - estimated,0.0,-17.0,-8.05,686.87153
+03 Hotend 24V 60W reference,sockR,Silicone sleeve - estimated,0.0,-17.0,-8.05,1028.01944
+03 Hotend 24V 60W reference,boltR0,M1.6x6 envelope 1,0.0,-17.0,-8.05,19.54171
+03 Hotend 24V 60W reference,boltR1,M1.6x6 envelope 2,0.0,-17.0,-8.05,19.54171
+03 Hotend 24V 60W reference,tip2,M6 nozzle OD envelope 0.4,0.0,-17.0,-8.05,221.01259
+07 Reference screws,HeatBolt5-1,Hotend M3x20 assumed -1,0,0,0,202.64889
+07 Reference screws,HeatBolt51,Hotend M3x20 assumed 1,0,0,0,202.64889
+05 Guide path only,tube3,PTFE alignment only,0.0,-17.0,34.15,375.5774
+04 HGX Lite v16,L3_0,Lite housing 0,0,-17,64,7086.67317
+04 HGX Lite v16,L3_1,Lite front 1,0,-17,64,4929.71645
+04 HGX Lite v16,L3_2,Thumb screw 2,0,-17,64,380.48335
+04 HGX Lite v16,L3_3,Spring 3,0,-17,64,101.43846
+04 HGX Lite v16,L3_4,Lite part 4,0,-17,64,42.22301
+04 HGX Lite v16,L3_5,Lite part 5,0,-17,64,1238.52576
+04 HGX Lite v16,L3_6,Lite part 6,0,-17,64,929.98559
+04 HGX Lite v16,L3_7,Lite part 7,0,-17,64,112.7371
+04 HGX Lite v16,L3_8,Lite part 8,0,-17,64,88.36407
+04 HGX Lite v16,L3_9,Lever 9,0,-17,64,2840.4779
+04 HGX Lite v16,L3_10,Lite part 10,0,-17,64,169.28577
+04 HGX Lite v16,L3_11,Lite part 11,0,-17,64,1066.65146
+04 HGX Lite v16,L3_12,Lite part 12,0,-17,64,473.61899
+04 HGX Lite v16,L3_13,Lite part 13,0,-17,64,250.84151
+04 HGX Lite v16,L3_14,Lite part 14,0,-17,64,929.98565
+04 HGX Lite v16,L3_15,Lite part 15,0,-17,64,112.7371
+04 HGX Lite v16,L3_16,Lite part 16,0,-17,64,88.36407
+04 HGX Lite v16,L3_17,Lite part 17,0,-17,64,1238.52576
+04 HGX Lite v16,L3_18,Coupler 18,0,-17,64,116.39601
+04 HGX Lite v16,L3_19,PTFE inlet 19,0,-17,64,83.69203
+04 HGX Lite v16,L3_20,Lite part 20,0,-17,64,24.23146
+04 HGX Lite v16,HGX6R,R HGX +4 grip trial,0,-17,64,139.25232
+04 HGX Lite v16,L3_22,Lite part 22,0,-17,64,82.50671
+04 HGX Lite v16,L3_23,Lite part 23,0,-17,64,200.76152
+04 HGX Lite v16,HGX6L,L HGX +4 grip trial,0,-17,64,139.25232
+04 HGX Lite v16,L3_25,Lite part 25,0,-17,64,82.50671
+04 HGX Lite v16,L3_26,Lite part 26,0,-17,64,200.76152
+04 HGX Lite v16,L3_27,Lite part 27,0,-17,64,200.76152
+04 HGX Lite v16,L3_28,Stepper motor 28,0,-17,64,25919.25327
+04 HGX Lite v16,L3_29,Pinion 29,0,-17,64,53.6111
+06 Fan service,Guide6,Guide6,0.0,-33.94,34.4,2174.71902
+02 Provisional,f,4010 reference frame,0.0,0.01,0.0,4630.83277
+06 Fan service,Grill6,Grill6,0.0,-51.94,34.4,4145.54728
+06 Fan service,R6_FanTL,L FanT assumed M3x25,0,0,0,237.52214
+06 Fan service,R6_FanBL,L FanB assumed M3x25,0,0,0,237.52214
+06 Fan service,R6_FanTR,R FanT assumed M3x25,0,0,0,237.52214
+06 Fan service,R6_FanBR,R FanB assumed M3x25,0,0,0,237.52214
+08 Fan inserts,R6_FanTLInsert,L M3 insert assumed 4.2x4.8,0,0,0,31.20129
+08 Fan inserts,R6_FanBLInsert,L M3 insert assumed 4.2x4.8,0,0,0,31.20129
+08 Fan inserts,R6_FanTRInsert,R M3 insert assumed 4.2x4.8,0,0,0,31.20129
+08 Fan inserts,R6_FanBRInsert,R M3 insert assumed 4.2x4.8,0,0,0,31.20129

@@ -1,0 +1,7 @@
+﻿Group,Source path,Name,dx mm,dy mm,dz mm,Volume mm3
+02 R10 two piece,A10,A HGX four point carrier,0,0,0,21508.34925
+02 R10 two piece,B10,B12 flared bridge + ducts,0,0,0,23649.35489
+09 R10 side hardware,SideM3_L,M3x8 flat 90 deg trial L,0,0,0,65.91834
+09 R10 side hardware,SideInsert_L,M3 4.2 x 4.8 nominal L,0,0,0,31.20129
+09 R10 side hardware,SideM3_R,M3x8 flat 90 deg trial R,0,0,0,65.91834
+09 R10 side hardware,SideInsert_R,M3 4.2 x 4.8 nominal R,0,0,0,31.20129
