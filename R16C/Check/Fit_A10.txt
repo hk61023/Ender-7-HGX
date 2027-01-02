@@ -1,0 +1,58 @@
+Reopened STEP, 68 solids. Static intersections involving B16C or nominal blowers. mm and mm^3.
+Side blower envelopes 40x40x10, 0.01 off contact planes. No tabs, leads, probes or side fan screws.
+B16C [[-37.40664, -50.1, -5.55], [37.40664, -1.0, 54.05]]
+Fan40L [[-40.7054, -42.6, 12.74738], [-24.201, -2.6, 53.85268]]
+Fan40R [[24.201, -42.6, 12.74738], [40.7054, -2.6, 53.85268]]
+sockR [[-7.1, -24.1, -4.45], [7.1, -9.9, 13.25]]
+tip2 [[-3.0, -20.0, -8.05], [3.0, -14.0, 2.55]]
+Z lip to nozzle 2.5
+Fan bores: side, Y, V on tilted face, diameter [[ -1.     -40.1     20.7174   1.75  ]
+ [ -1.     -40.1     55.7175   1.75  ]
+ [ -1.      -5.1     20.7174   1.75  ]
+ [ -1.      -5.1     55.7175   1.75  ]
+ [  1.     -40.1     20.7174   1.75  ]
+ [  1.     -40.1     55.7175   1.75  ]
+ [  1.      -5.1     20.7174   1.75  ]
+ [  1.      -5.1     55.7175   1.75  ]]
+intersection B16C Fan40L 0
+intersection B16C Fan40R 0
+intersection B16C p 0
+intersection B16C R6_BL 0
+intersection B16C R6_BR 0
+intersection B16C A10 0
+intersection B16C SideM3_L 0
+intersection B16C SideInsert_L 0
+intersection B16C SideM3_R 0
+intersection B16C SideInsert_R 0
+intersection B16C sinkR 0
+intersection B16C grub2 0
+intersection B16C break2 0
+intersection B16C coreR 0
+intersection B16C cerR 0
+intersection B16C sockR 0
+intersection B16C boltR0 0
+intersection B16C boltR1 0
+intersection B16C tip2 0
+intersection B16C HeatBolt5-1 0
+intersection B16C HeatBolt51 0
+intersection B16C tube3 0
+intersection B16C Guide6 0
+intersection B16C f 0
+intersection B16C Grill6 0
+intersection B16C R6_FanTL 0
+intersection B16C R6_FanBL 0
+intersection B16C R6_FanTR 0
+intersection B16C R6_FanBR 0
+intersection B16C R6_FanTLInsert 0
+intersection B16C R6_FanBLInsert 0
+intersection B16C R6_FanTRInsert 0
+intersection B16C R6_FanBRInsert 0
+intersection Fan40L p 0
+intersection Fan40L A10 0
+intersection Fan40L SideM3_L 0
+intersection Fan40L SideInsert_L 0
+intersection Fan40R p 0
+intersection Fan40R A10 0
+intersection Fan40R SideM3_R 0
+intersection Fan40R SideInsert_R 0
+checked 198 pairs, exact common on 41 overlapping bounds; positive intersections >1e-5 []

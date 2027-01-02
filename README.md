@@ -1,28 +1,28 @@
-# Ender-7 HGX Lite Toolhead · R16-B
+# Ender-7 HGX Lite Toolhead · R16-C
 
 Original designs and documentation by hk61023 · [CC BY-SA 4.0](LICENSE) · [Attribution and third-party exclusions](NOTICE.md)
 
-[简体中文](README.zh-CN.md) · [Print files](R16B/Print) · [STEP models](R16B/CAD) · [Fit checks](R16B/Check) · [Earlier designs](https://github.com/hk61023/Ender-7-HGX/releases/tag/design-history)
+[简体中文](README.zh-CN.md) · [Print files](R16C/Print) · [STEP models](R16C/CAD) · [Fit checks](R16C/Check) · [Earlier designs](https://github.com/hk61023/Ender-7-HGX/releases/tag/design-history) · [R16-B](R16B) · [B16C 3MF](R16C/Print/B16C_BED.3mf)
 
-## R16-B · Choose one HGX Lite carrier
+## R16-C · Choose one HGX Lite carrier
 
-**Already using A10 or A13? Print only [B16B_BED.stl](R16B/Print/B16B_BED.stl).** Both heights use the same removable dual duct. For a complete build, pick one row. Each 3MF includes the carrier and sleeve in print orientation, with no machine or material settings.
+**Already using A10 or A13? Print only [B16C_BED.stl](R16C/Print/B16C_BED.stl).** Both heights use the same removable dual duct. For a complete build, pick one row. Each 3MF includes the carrier and sleeve in print orientation, with no machine or material settings.
 
 | HGX platform | Motor in reference assembly | Print both parts | Carrier only | Assembly |
 |---|---|---|---|---|
-| A10 · original height | Front | [A10 + B16B](R16B/Print/R16B_A10_BED.3mf) | [A10 STL](R16B/Print/A10_BED.stl) | [STEP](R16B/CAD/E7_HGX_R16B_A10.step) |
-| A13 · raised 14 mm | Rear | [A13 + B16B](R16B/Print/R16B_A13_BED.3mf) | [A13 STL](R16B/Print/A13_BED.stl) | [STEP](R16B/CAD/E7_HGX_R16B_A13.step) |
+| A10 · original height | Front | [A10 + B16C](R16C/Print/R16C_A10_BED.3mf) | [A10 STL](R16C/Print/A10_BED.stl) | [STEP](R16C/CAD/E7_HGX_R16C_A10.step) |
+| A13 · raised 14 mm | Rear | [A13 + B16C](R16C/Print/R16C_A13_BED.3mf) | [A13 STL](R16C/Print/A13_BED.stl) | [STEP](R16C/CAD/E7_HGX_R16C_A13.step) |
 
 A13 raises the mounting face from Z64 to Z78. The reference HGX screw shanks and PTFE guide are 14 mm longer. Check engagement and tube seating on your machine. The [front guide](R12/Print/E7_Guide6.stl) and [grille](R12/Print/E7_Grill6.stl) are unchanged.
 
-![Raised A13 assembly, B16B side view and section through the nozzle](R16B/R16B.png)
+![Raised A13 assembly, B16C side view and section through the nozzle](R16C/R16C.png)
 
 ### Duct alignment and fit
 
-- Each 40 × 40 × 10 mm blower uses a 35 × 35 mm hole pattern. The rear holes stay in place. The fan and inlet move 2.75 mm toward the carriage.
+- Each 40 × 40 × 10 mm blower uses a 35 × 35 mm hole pattern. R16-C narrows the inlet from 33.5 × 8.6 mm to 29 × 8.6 mm. The blower outlet housing measures 30 mm. Check both ends for obstruction because the clear opening is unmeasured.
 - Two 16 × 4.2 mm outlets sit 15 mm either side of the nozzle axis. The lowest lip is **2.50 mm above the nozzle tip** in CAD. Check both sides against your actual nozzle.
 - Fit the carrier and hotend, slide the sleeve up from below and install both side locks before fitting the fans. Check the first bridge span of about 11.4 mm in your slicer. Keep support out of the passages.
-- Both 68-solid assemblies passed the [A10](R16B/Check/Fit_A10.txt) and [A13](R16B/Check/Fit_A13.txt) static checks for the sleeve and two fan envelopes. The A13 model leaves about 0.45 mm between the fan and side screw. Check real fan outlets, screw heads, wiring, probe clearance and full travel before use. Cooling performance remains untested.
+- Both 68-solid assemblies passed the [A10](R16C/Check/Fit_A10.txt) and [A13](R16C/Check/Fit_A13.txt) static checks for the sleeve and two fan envelopes. Check real fan outlets, screw heads, wiring, probe clearance and full travel before use. Cooling performance remains untested.
 
 ## R12 archive · A10 with B12
 

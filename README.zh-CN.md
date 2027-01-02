@@ -1,28 +1,28 @@
-# Ender-7 HGX Lite 打印头升级 · R16-B
+# Ender-7 HGX Lite 打印头升级 · R16-C
 
 hk61023 原创设计与文档采用 [CC BY-SA 4.0](LICENSE) · [署名示例与第三方参考件说明](NOTICE.md)
 
-[English](README.md) · [打印文件](R16B/Print) · [STEP 模型](R16B/CAD) · [检查记录](R16B/Check)
+[English](README.md) · [打印文件](R16C/Print) · [STEP 模型](R16C/CAD) · [检查记录](R16C/Check) · [R16-B](R16B) · [B16C 3MF](R16C/Print/B16C_BED.3mf)
 
-## R16-B · 挤出机底座二选一
+## R16-C · 挤出机底座二选一
 
-**已有 A10 或 A13，只需打印 [B16B_BED.stl](R16B/Print/B16B_BED.stl)。** 两种高度共用新版双风道。新装机选下表一套即可，3MF 已包含摆好方向的底座和风道，未附机器及材料参数。
+**已有 A10 或 A13，只需打印 [B16C_BED.stl](R16C/Print/B16C_BED.stl)。** 两种高度共用新版双风道。新装机选下表一套即可，3MF 已包含摆好方向的底座和风道，未附机器及材料参数。
 
 | HGX 底座 | 参考总装电机朝向 | 整套打印 | 单独底座 | 参考总装 |
 |---|---|---|---|---|
-| A10 老款原高度 | 朝前 | [A10 + B16B](R16B/Print/R16B_A10_BED.3mf) | [A10 STL](R16B/Print/A10_BED.stl) | [STEP](R16B/CAD/E7_HGX_R16B_A10.step) |
-| A13 垫高 14 mm | 朝后 | [A13 + B16B](R16B/Print/R16B_A13_BED.3mf) | [A13 STL](R16B/Print/A13_BED.stl) | [STEP](R16B/CAD/E7_HGX_R16B_A13.step) |
+| A10 老款原高度 | 朝前 | [A10 + B16C](R16C/Print/R16C_A10_BED.3mf) | [A10 STL](R16C/Print/A10_BED.stl) | [STEP](R16C/CAD/E7_HGX_R16C_A10.step) |
+| A13 垫高 14 mm | 朝后 | [A13 + B16C](R16C/Print/R16C_A13_BED.3mf) | [A13 STL](R16C/Print/A13_BED.stl) | [STEP](R16C/CAD/E7_HGX_R16C_A13.step) |
 
 A13 安装面从 Z64 升至 Z78，参考总装中的挤出机螺杆与 PTFE 导管相应加长 14 mm。按实物核对螺纹咬合和导管插入深度。前风扇沿用原[导风件](R12/Print/E7_Guide6.stl)和[网罩](R12/Print/E7_Grill6.stl)。
 
-![A13 垫高总装、B16B 侧面及喷嘴中心剖面](R16B/R16B.png)
+![A13 垫高总装、B16C 侧面及喷嘴中心剖面](R16C/R16C.png)
 
 ### 风道与试装
 
-- 两侧 40 × 40 × 10 mm 鼓风机采用 35 × 35 mm 孔距。后排孔不动，风扇和入口一起向挂板移动 2.75 mm。
+- 两侧 40 × 40 × 10 mm 鼓风机采用 35 × 35 mm 孔距。R16-C 将入口从 33.5 × 8.6 mm 收窄至 29 × 8.6 mm。风嘴外壳实测长 30 mm，净开口未测。试装时检查两端是否挡风。
 - 双出口各 16 × 4.2 mm，中心距喷嘴轴线各 15 mm。模型中风道最低边比喷嘴尖端高 **2.50 mm**，请核对实物左右两侧。
 - 先装底座及热端，从下向上套入风道，拧好两侧沉头螺丝再装风扇。切片时检查约 11.4 mm 的首次桥接跨度，避免支撑堵住风道。
-- [A10](R16B/Check/Fit_A10.txt) 和 [A13](R16B/Check/Fit_A13.txt) 两套总装各含 68 个实体。针对风道和两个风扇占位件的静态检查均未发现穿透。A13 中风扇离侧锁螺丝最近约 0.45 mm，需实机检查风嘴、螺丝头、线束、探针及全行程。冷却性能尚未实测。
+- [A10](R16C/Check/Fit_A10.txt) 和 [A13](R16C/Check/Fit_A13.txt) 两套总装各含 68 个实体。针对风道和两个风扇占位件的静态检查均未发现穿透。需实机检查风嘴、螺丝头、线束、探针及全行程。冷却性能尚未实测。
 
 ## R12 存档 · A10 搭配 B12
 
