@@ -1,0 +1,15 @@
+Fan40L p distance mm 2.59999
+Fan40L A13 distance mm 0.58989
+Fan40L SideM3_L distance mm 0.45427
+Fan40L B16B distance mm 0.00997
+Fan40R p distance mm 2.59999
+Fan40R A13 distance mm 0.58989
+Fan40R SideM3_R distance mm 0.45427
+Fan40R B16B distance mm 0.01
+B16B sockR min surface distance mm 6.5174
+B16B tip2 min surface distance mm 10.6174
+B16B coreR min surface distance mm 7.38533
+B16B p min surface distance mm 0.99999
+B16B Guide6 min surface distance mm 0.0
+B16B Grill6 min surface distance mm 0.6
+B16B f min surface distance mm 0.6

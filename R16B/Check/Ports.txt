@@ -1,0 +1,8 @@
+Single solid, watertight, Euler, mesh volume mm3, bounds 1 True -30 24550.12367680517 [[-37.40664291 -50.10000229  -5.55000019]
+ [ 37.40664291  -1.          54.04999924]]
+Single solid, watertight, Euler, mesh volume mm3, bounds 1 True -30 24550.122713000554 [[ 0.          0.          0.        ]
+ [74.81328583 59.59999847 49.10000229]]
+-1 inlet corners along y and short side [-16.74999847  -4.29984795] [16.7500001   4.30015349] dimensions [33.49999857  8.60000144]
+-1 outlet corners along y and short side [-8.         -2.10000005] [8.         2.10000006] dimensions [16.          4.20000011]
+1 inlet corners along y and short side [-16.74999847  -4.30015349] [16.7500001   4.29984795] dimensions [33.49999857  8.60000144]
+1 outlet corners along y and short side [-8.         -2.10000006] [8.         2.10000005] dimensions [16.          4.20000011]

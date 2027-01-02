@@ -1,14 +1,38 @@
-# Ender-7 HGX Lite Toolhead · R12
+# Ender-7 HGX Lite Toolhead · R16-B
 
 Original designs and documentation by hk61023 · [CC BY-SA 4.0](LICENSE) · [Attribution and third-party exclusions](NOTICE.md)
 
-[简体中文](README.zh-CN.md) · [Print files](https://github.com/hk61023/Ender-7-HGX/releases/download/R12/Ender7-HGX-R12-Print.zip) · [Full CAD package](https://github.com/hk61023/Ender-7-HGX/releases/download/R12/Ender7-HGX-R12-Full.zip) · [Earlier designs](https://github.com/hk61023/Ender-7-HGX/releases/tag/design-history)
+[简体中文](README.zh-CN.md) · [Print files](R16B/Print) · [STEP models](R16B/CAD) · [Fit checks](R16B/Check) · [Earlier designs](https://github.com/hk61023/Ender-7-HGX/releases/tag/design-history)
+
+## R16-B · Choose one HGX Lite carrier
+
+**Already using A10 or A13? Print only [B16B_BED.stl](R16B/Print/B16B_BED.stl).** Both heights use the same removable dual duct. For a complete build, pick one row. Each 3MF includes the carrier and sleeve in print orientation, with no machine or material settings.
+
+| HGX platform | Motor in reference assembly | Print both parts | Carrier only | Assembly |
+|---|---|---|---|---|
+| A10 · original height | Front | [A10 + B16B](R16B/Print/R16B_A10_BED.3mf) | [A10 STL](R16B/Print/A10_BED.stl) | [STEP](R16B/CAD/E7_HGX_R16B_A10.step) |
+| A13 · raised 14 mm | Rear | [A13 + B16B](R16B/Print/R16B_A13_BED.3mf) | [A13 STL](R16B/Print/A13_BED.stl) | [STEP](R16B/CAD/E7_HGX_R16B_A13.step) |
+
+A13 raises the mounting face from Z64 to Z78. The reference HGX screw shanks and PTFE guide are 14 mm longer. Check engagement and tube seating on your machine. The [front guide](R12/Print/E7_Guide6.stl) and [grille](R12/Print/E7_Grill6.stl) are unchanged.
+
+![Raised A13 assembly, B16B side view and section through the nozzle](R16B/R16B.png)
+
+### Duct alignment and fit
+
+- Each 40 × 40 × 10 mm blower uses a 35 × 35 mm hole pattern. The rear holes stay in place. The fan and inlet move 2.75 mm toward the carriage.
+- Two 16 × 4.2 mm outlets sit 15 mm either side of the nozzle axis. The lowest lip is **2.50 mm above the nozzle tip** in CAD. Check both sides against your actual nozzle.
+- Fit the carrier and hotend, slide the sleeve up from below and install both side locks before fitting the fans. Check the first bridge span of about 11.4 mm in your slicer. Keep support out of the passages.
+- Both 68-solid assemblies passed the [A10](R16B/Check/Fit_A10.txt) and [A13](R16B/Check/Fit_A13.txt) static checks for the sleeve and two fan envelopes. The A13 model leaves about 0.45 mm between the fan and side screw. Check real fan outlets, screw heads, wiring, probe clearance and full travel before use. Cooling performance remains untested.
+
+## R12 archive · A10 with B12
+
+[Print files](https://github.com/hk61023/Ender-7-HGX/releases/download/R12/Ender7-HGX-R12-Print.zip) · [Full CAD package](https://github.com/hk61023/Ender-7-HGX/releases/download/R12/Ender7-HGX-R12-Full.zip) · [Earlier designs](https://github.com/hk61023/Ender-7-HGX/releases/tag/design-history)
 
 This Creality Ender-7 upgrade pairs a four-point HGX Lite carrier with a removable sleeve that holds both cooling ducts and both side fan mounts. **Already using A10? Print only B12_BED.stl.** R12 rounds the joints between the reinforced front bridge and the ducts.
 
 ![R12 toolhead and cooling ducts](R12/Poster.png)
 
-## Choose your files
+### Choose your files
 
 | What you need | Files in [R12/Print](R12/Print) |
 |---|---|
@@ -18,13 +42,13 @@ This Creality Ender-7 upgrade pairs a four-point HGX Lite carrier with a removab
 
 The reference assembly uses an HGX Lite v16, a 24 V 60 W ceramic hotend and a 4010 front fan. All dimensions are in millimetres. **Experimental fit.** Check your side fans, hotend dimensions and cable routing before printing. Heat resistance and bridge strength still need physical testing.
 
-## Slicing
+### Slicing
 
 The 3MF contains two positioned models without printer or material profiles. Keep the BED orientation with the carrier top and sleeve rear face on the build plate. Start with a 0.4 mm nozzle, 0.20 mm layers and five walls. Consider local solid infill at both ends of the bridge. Preview the first 11.6 mm span and add accessible supports where needed. Keep the air passages clear. Support both ends by hand during support removal.
 
 ![Rounded bridge ends](R12/Bridge.png)
 
-## Hardware and assembly
+### Hardware and assembly
 
 Check screw engagement and insert hole sizes against your parts. These are trial dimensions. Source side fan fasteners separately.
 
@@ -43,7 +67,7 @@ Check screw engagement and insert hole sizes against your parts. These are trial
 
 ![Front fan and bridge clearance](R12/Fit.png)
 
-## CAD and test results
+### CAD and test results
 
 Edit A10.step and B12.step in [CAD](R12/CAD). Inspect the joint in Joint_R12.step or open E7_HGX_R12.step for the reference assembly. The CSV position named B10 holds B12. Third-party reference models remain the property of their creators.
 
@@ -53,7 +77,7 @@ Share fit photos, fan models, materials, slicer settings and measured clearances
 
 ## Design history / 设计沿革
 
-[Historical downloads / 历史版本下载](https://github.com/hk61023/Ender-7-HGX/releases/tag/design-history) · [Current R12 / 当前版本](https://github.com/hk61023/Ender-7-HGX/releases/tag/R12)
+[Historical downloads / 历史版本下载](https://github.com/hk61023/Ender-7-HGX/releases/tag/design-history) · [R12 download / R12 下载](https://github.com/hk61023/Ender-7-HGX/releases/tag/R12)
 
 Each ZIP includes STEP models, printable meshes, illustrations, original checks and an English guide. Keep A9 and B9 together. A10 accepts B10, B11 or B12.  
 每个压缩包均含设计、打印文件、图示、检查记录及英中文说明。A9 只配 B9，A10 可搭配 B10、B11 或 B12。
@@ -62,6 +86,6 @@ Each ZIP includes STEP models, printable meshes, illustrations, original checks 
 |---|---|---|
 | [R8ES](https://github.com/hk61023/Ender-7-HGX/releases/download/design-history/Ender7-HGX-R8ES.zip) | **One-piece shell.** The last one-piece design before the split. Tapered lower supports reduced solid volume by 5.7% versus R8 E. Simulated displacement under the HGX load increased by 7–8.5%. | 一体式轻量壳 |
 | [R9](https://github.com/hk61023/Ender-7-HGX/releases/download/design-history/Ender7-HGX-R9.zip) | **First split shell.** A9 carries the extruder and B9 contains both ducts. Two screws enter from below through mounting ears. | 首次分件，底部锁紧 |
-| [R10](https://github.com/hk61023/Ender-7-HGX/releases/download/design-history/Ender7-HGX-R10.zip) | **Side-lock sleeve.** The A10 carrier and B10 sleeve replace the bottom ears with side guides and two countersunk screws. The original thin front bridge fractured during use. Choose R12 for a new build. | 取消底耳，改用左右侧锁 |
+| [R10](https://github.com/hk61023/Ender-7-HGX/releases/download/design-history/Ender7-HGX-R10.zip) | **Side-lock sleeve.** The A10 carrier and B10 sleeve replace the bottom ears with side guides and two countersunk screws. The original thin front bridge fractured during use. R12 and R16-B retain the reinforced bridge. | 取消底耳，改用左右侧锁 |
 | [R11](https://github.com/hk61023/Ender-7-HGX/releases/download/design-history/Ender7-HGX-R11.zip) | **Reinforced bridge.** B11 retains A10. The bridge centre section grew from 23.77 to 56.78 mm². This measures geometry only. R12 further rounds the transitions into the ducts. | 横梁加厚，扩大根部连接 |
 

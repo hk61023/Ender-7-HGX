@@ -1,0 +1,4 @@
+XY pitch 0.025 mm; min Z of fixed set minus max Z of B across shared projections, A13 0.0 number crossing by >0.001 mm 0 contact pixels 290179
+-26.4 -27.925 54.05 54.05
+XY pitch 0.025 mm; min Z of fixed set minus max Z of B across shared projections, plate, bolts, hotend 3.7003440856933594 number crossing by >0.001 mm 0 contact pixels 0
+-26.0 -27.925 57.750343 54.05

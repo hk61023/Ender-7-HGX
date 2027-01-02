@@ -1,0 +1,2 @@
+B16B back first central bridge layer 202 previous open width 11.4
+B16B back layers 246 bed 427.84 projection 475.96 above model 188.92 vol 24563.9 islands [] overhang [(131, 97.3), (126, 78.6), (202, 67.5), (40, 17.6), (2, 17.4), (192, 14.4)]
